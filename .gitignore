@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Descargas (videos/audios, no van al repo)
+backend/downloads/
+frontend/downloads/
+
+# Node (el resto está en frontend/.gitignore)
+node_modules/
+dist/
+
+# Varios
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/
